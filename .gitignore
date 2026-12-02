@@ -2,4 +2,4 @@
 **/aws_config/
 __pycache__/
 *.joblib
-.pem
+*.pem
